@@ -28,6 +28,7 @@ export interface Plan {
 }
 
 export interface Result {
+  id?: string;
   angle: Angle;
   background: Background;
   style: Style;
@@ -41,6 +42,12 @@ export interface Result {
     negative_prompt: string;
     guidance_scale: number;
   };
+  isRegenerating?: boolean;
 }
 
-export type AppState = 'idle' | 'confirming' | 'generating' | 'done' | 'error';
+export type AppState = 'idle' | 'generating' | 'done' | 'error';
+
+export interface MusicTrack {
+  name: string;
+  url: string | null;
+}

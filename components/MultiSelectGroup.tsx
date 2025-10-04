@@ -23,7 +23,7 @@ const MultiSelectGroup = <T extends string,>({
 
   return (
     <div>
-      <label className="block text-sm font-medium text-gray-400 mb-2">{label}</label>
+      <label className="block text-sm font-medium text-gray-300 mb-2">{label}</label>
       <div className="flex flex-wrap gap-2">
         {options.map((option) => (
           <button
@@ -32,8 +32,8 @@ const MultiSelectGroup = <T extends string,>({
             onClick={() => handleToggle(option)}
             className={`px-3 py-1.5 text-sm font-medium rounded-full transition-colors duration-200 ${
               selectedOptions.includes(option)
-                ? 'bg-indigo-600 text-white ring-2 ring-offset-2 ring-offset-gray-800 ring-indigo-500'
-                : 'bg-gray-700 text-gray-300 hover:bg-gray-600'
+                ? 'bg-indigo-600 text-white ring-2 ring-offset-2 ring-offset-gray-900 ring-indigo-500'
+                : 'bg-gray-800/60 text-gray-300 hover:bg-gray-700/80'
             }`}
           >
             {option.replace(/_/g, ' ').replace(/\b\w/g, l => l.toUpperCase())}
